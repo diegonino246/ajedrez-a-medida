@@ -27,4 +27,12 @@ Los diseños y las piezas propias se guardan en el navegador (`localStorage`). S
 | Secundario (30 %) | `#D8E0D8` verde niebla |
 | Texto principal | `#4F6D5A` verde musgo medio |
 | Acento (10 %) | `#5C7C66` verde eucalipto |
+
+
+
+## Créditos
+
+La idea y el diseño de esta página son de **diegonino246**: las reglas personalizadas, la paleta de colores, el estilo del tablero y las funciones que debía tener.
+
+El código fue escrito por [Claude](https://claude.ai), el asistente de inteligencia artificial de Anthropic, a partir de esa idea.
  
